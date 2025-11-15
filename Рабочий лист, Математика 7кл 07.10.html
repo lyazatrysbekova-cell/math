@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рабочий лист: График линейной функции</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-top: 25px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+        }
+        h2 {
+            font-size: 1.8em;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .task {
+            background-color: #e9f7ff;
+            border-left: 5px solid #007bff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .task p {
+            font-weight: bold;
+            color: #004085;
+        }
+        .input-field {
+            width: 90%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .formula {
+            font-style: italic;
+            background-color: #f0f8ff;
+            padding: 5px 10px;
+            border-radius: 4px;
+            display: inline-block;
+            margin: 0 5px;
+            font-family: 'Times New Roman', serif;
+            font-size: 1.1em;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Рабочий лист по алгебре</h1>
+        <p style="text-align: center; font-size: 1.2em;">Тема: График линейной функции</p>
+        <p style="text-align: center;">Класс: _______ Дата: _______ Имя: _______</p>
+
+        <h2>1. Что такое линейная функция?</h2>
+        <p>Линейная функция - это функция, которую можно записать в виде <span class="formula">y = kx + b</span>, где:</p>
+        <ul>
+            <li><span class="formula">x</span> и <span class="formula">y</span> - переменные;</li>
+            <li><span class="formula">k</span> - коэффициент угла наклона (угловой коэффициент);</li>
+            <li><span class="formula">b</span> - свободный член (точка пересечения с осью Y).</li>
+        </ul>
+        <p>Графиком линейной функции всегда является прямая линия.</p>
+
+        <h2>2. Построение графика линейной функции</h2>
+        <p>Для построения графика прямой достаточно найти координаты двух точек, принадлежащих этой прямой.</p>
+
+        <div class="task">
+            <p>Задание 1: Заполните таблицу значений для функции <span class="formula">y = 2x + 1</span>.</p>
+            <table border="1" style="width: 100%; border-collapse: collapse; text-align: center; margin-top: 15px;">
+                <thead>
+                    <tr>
+                        <th style="padding: 8px;">x</th>
+                        <th style="padding: 8px;">-2</th>
+                        <th style="padding: 8px;">-1</th>
+                        <th style="padding: 8px;">0</th>
+                        <th style="padding: 8px;">1</th>
+                        <th style="padding: 8px;">2</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px;">y</td>
+                        <td style="padding: 8px;"><input type="text" class="input-field"></td>
+                        <td style="padding: 8px;"><input type="text" class="input-field"></td>
+                        <td style="padding: 8px;"><input type="text" class="input-field"></td>
+                        <td style="padding: 8px;"><input type="text" class="input-field"></td>
+                        <td style="padding: 8px;"><input type="text" class="input-field"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="task">
+            <p>Задание 2: Постройте график функции <span class="formula">y = 2x + 1</span>, используя полученные точки. (Используйте отдельный лист бумаги или тетрадь в клетку)</p>
+            <p>Нарисуйте координатную плоскость, отметьте точки и проведите через них прямую.</p>
+            <p><em>Вопрос: В какой точке график пересекает ось Y?</em></p>
+            <input type="text" class="input-field" placeholder="Ваш ответ">
+        </div>
+
+        <h2>3. Влияние коэффициентов k и b</h2>
+
+        <h3>Коэффициент k (угловой коэффициент)</h3>
+        <ul>
+            <li>Если <span class="formula">k > 0</span>, функция возрастает (график идет вверх слева направо).</li>
+            <li>Если <span class="formula">k < 0</span>, функция убывает (график идет вниз слева направо).</li>
+            <li>Если <span class="formula">k = 0</span>, функция <span class="formula">y = b</span> (график параллелен оси X).</li>
+        </ul>
+
+        <h3>Коэффициент b (свободный член)</h3>
+        <ul>
+            <li>Коэффициент <span class="formula">b</span> показывает точку пересечения графика с осью Y.</li>
+            <li>График пересекает ось Y в точке с координатами <span class="formula">(0; b)</span>.</li>
+        </ul>
+
+        <div class="task">
+            <p>Задание 3: Определите, возрастает или убывает функция, и укажите точку пересечения с осью Y.</p>
+            <ol>
+                <li><p><span class="formula">y = 3x - 5</span></p>
+                    <p>Возрастает / Убывает: <input type="text" class="input-field"></p>
+                    <p>Пересечение с осью Y: <input type="text" class="input-field"></p></li>
+                <li><p><span class="formula">y = -x + 2</span></p>
+                    <p>Возрастает / Убывает: <input type="text" class="input-field"></p>
+                    <p>Пересечение с осью Y: <input type="text" class="input-field"></p></li>
+                <li><p><span class="formula">y = 0.5x</span></p>
+                    <p>Возрастает / Убывает: <input type="text" class="input-field"></p>
+                    <p>Пересечение с осью Y: <input type="text" class="input-field"></p></li>
+                <li><p><span class="formula">y = 4</span></p>
+                    <p>Возрастает / Убывает: <input type="text" class="input-field"></p>
+                    <p>Пересечение с осью Y: <input type="text" class="input-field"></p></li>
+            </ol>
+        </div>
+
+        <div class="task">
+            <p>Задание 4: Напишите уравнение линейной функции, график которой:</p>
+            <ol>
+                <li>Проходит через точки (0; 3) и (2; 7).<br><input type="text" class="input-field"></li>
+                <li>Параллелен графику <span class="formula">y = -2x + 1</span> и пересекает ось Y в точке (0; -4).<br><input type="text" class="input-field"></li>
+            </ol>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2023 Ваш учитель математики. Все права защищены.</p>
+        </div>
+    </div>
+</body>
+</html>
